@@ -1,0 +1,67 @@
+{
+    "$schema": "https://yourtool.com/schemas/v1/config.schema.json",
+    "projectMetadata": {
+      "name": "EnterprisePythonAnalyzer",
+      "version": "2026.1.0",
+      "complianceLevel": "SOC2"
+    },
+    "engineSettings": {
+      "exclude": [
+        "**/node_modules/*",
+        "**/__pycache__/*",
+        "tests/mocks/**",
+        "dist/",
+        "build/",
+        "venv/*"
+      ]
+    },
+    "ruleGroups": {
+      "security": {
+        "enabled": true,
+        "level": "error",
+        "rules": ["SEC-001-MD5", "SEC-002-SQLI", "SEC-003-SHELL"]
+      },
+      "linting": {
+        "enabled": true,
+        "level": "warning",
+        "rules": ["LINT-001-UNUSED", "LINT-002-FORMAT"]
+      }
+    },
+    "customRules": [
+      {
+        "id": "CUST-001",
+        "name": "NoUnsafeSubprocess",
+        "description": "Prevents command injection by disabling shell execution in subprocesses.",
+        "severity": "critical",
+        "match": {
+          "type": "CallExpression",
+          "function": "subprocess.call",
+          "argumentMatch": "shell=True"
+        },
+        "fix": {
+          "action": "replace_attribute",
+          "target": "shell",
+          "value": "False"
+        }
+      },
+      {
+        "id": "CUST-002",
+        "name": "UseLoggingInsteadOfPrint",
+        "description": "Standardizes output to use the system logger for better observability.",
+        "severity": "medium",
+        "match": {
+          "type": "CallExpression",
+          "function": "print"
+        },
+        "fix": {
+          "action": "rename_function",
+          "value": "logging.info"
+        }
+      }
+    ],
+    "preCommit": {
+      "failOn": "warning",
+      "autoStage": true,
+      "verbose": false
+    }
+  }

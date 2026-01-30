@@ -1,0 +1,350 @@
+[
+  {
+    "description": "Line too long (over 79 characters)",
+    "check_name": "formatting",
+    "fingerprint": "fd1b2802bf1399dbb3564419db2e79dc",
+    "severity": "info",
+    "location": {
+      "path": "vuln_repo/engine.py",
+      "lines": {
+        "begin": 15
+      }
+    }
+  },
+  {
+    "description": "Missing docstring for classdef AnalysisEngine",
+    "check_name": "linting",
+    "fingerprint": "bdd805e86fe20fed315dd757f3e6bc8a",
+    "severity": "minor",
+    "location": {
+      "path": "vuln_repo/engine.py",
+      "lines": {
+        "begin": 3
+      }
+    }
+  },
+  {
+    "description": "Missing docstring for functiondef __init__",
+    "check_name": "linting",
+    "fingerprint": "6df20b2273d026eb96d64c143725b410",
+    "severity": "minor",
+    "location": {
+      "path": "vuln_repo/engine.py",
+      "lines": {
+        "begin": 4
+      }
+    }
+  },
+  {
+    "description": "Missing docstring for functiondef analyze_and_fix",
+    "check_name": "linting",
+    "fingerprint": "2d5fcb106062a6d4c8f6df6d15fc8b27",
+    "severity": "minor",
+    "location": {
+      "path": "vuln_repo/engine.py",
+      "lines": {
+        "begin": 8
+      }
+    }
+  },
+  {
+    "description": "Line too long (over 79 characters)",
+    "check_name": "formatting",
+    "fingerprint": "e851aa30c00828eb0fd6847b9ca16dcc",
+    "severity": "info",
+    "location": {
+      "path": "vuln_repo/my_analyzer.py",
+      "lines": {
+        "begin": 12
+      }
+    }
+  },
+  {
+    "description": "Line too long (over 79 characters)",
+    "check_name": "formatting",
+    "fingerprint": "4be5dbb5307620b671e4c0503581547b",
+    "severity": "info",
+    "location": {
+      "path": "vuln_repo/my_analyzer.py",
+      "lines": {
+        "begin": 41
+      }
+    }
+  },
+  {
+    "description": "Unused import: libcst",
+    "check_name": "linting",
+    "fingerprint": "38431528c6ace85093057affbaadc920",
+    "severity": "minor",
+    "location": {
+      "path": "vuln_repo/my_analyzer.py",
+      "lines": {
+        "begin": 1
+      }
+    }
+  },
+  {
+    "description": "Missing docstring for functiondef run_analyzer",
+    "check_name": "linting",
+    "fingerprint": "ecc601a7a414f7d183291991e938edda",
+    "severity": "minor",
+    "location": {
+      "path": "vuln_repo/my_analyzer.py",
+      "lines": {
+        "begin": 24
+      }
+    }
+  },
+  {
+    "description": "Missing docstring for functiondef leave_Call",
+    "check_name": "linting",
+    "fingerprint": "99cc073c47e3e9204ebf25d6c01a2ee1",
+    "severity": "minor",
+    "location": {
+      "path": "vuln_repo/my_analyzer.py",
+      "lines": {
+        "begin": 8
+      }
+    }
+  },
+  {
+    "description": "Imports not in alphabetical order",
+    "check_name": "imports",
+    "fingerprint": "320dfcd0e776e148794e3ec0a1fd06dc",
+    "severity": "info",
+    "location": {
+      "path": "vuln_repo/my_analyzer.py",
+      "lines": {
+        "begin": 1
+      }
+    }
+  },
+  {
+    "description": "Prevents command injection by disabling shell execution in subprocesses.",
+    "check_name": "antipattern",
+    "fingerprint": "373aefac35de0d8cceeaebf4341e922f",
+    "severity": "major",
+    "location": {
+      "path": "vuln_repo/my_analyzer.py",
+      "lines": {
+        "begin": 7
+      }
+    }
+  },
+  {
+    "description": "Use logging instead of print",
+    "check_name": "antipattern",
+    "fingerprint": "76d1e1f93489d2b8d08e74d352a16b89",
+    "severity": "major",
+    "location": {
+      "path": "vuln_repo/my_analyzer.py",
+      "lines": {
+        "begin": 38
+      }
+    }
+  },
+  {
+    "description": "Standardizes output to use the system logger for better observability.",
+    "check_name": "antipattern",
+    "fingerprint": "29f35d2363c69b48f193c939c119b619",
+    "severity": "major",
+    "location": {
+      "path": "vuln_repo/my_analyzer.py",
+      "lines": {
+        "begin": 38
+      }
+    }
+  },
+  {
+    "description": "Use logging instead of print",
+    "check_name": "antipattern",
+    "fingerprint": "7f5cd33dd756ea4450bd01155a9587bd",
+    "severity": "major",
+    "location": {
+      "path": "vuln_repo/my_analyzer.py",
+      "lines": {
+        "begin": 41
+      }
+    }
+  },
+  {
+    "description": "Standardizes output to use the system logger for better observability.",
+    "check_name": "antipattern",
+    "fingerprint": "fb9047251dd147a0eb402f78119b2d9e",
+    "severity": "major",
+    "location": {
+      "path": "vuln_repo/my_analyzer.py",
+      "lines": {
+        "begin": 41
+      }
+    }
+  },
+  {
+    "description": "Trailing whitespace",
+    "check_name": "formatting",
+    "fingerprint": "4c26934415b21c08fe9abe8053c14262",
+    "severity": "info",
+    "location": {
+      "path": "vuln_repo/app.py",
+      "lines": {
+        "begin": 7
+      }
+    }
+  },
+  {
+    "description": "Trailing whitespace",
+    "check_name": "formatting",
+    "fingerprint": "8c91f662a6e0871f5a09c3ef107672c5",
+    "severity": "info",
+    "location": {
+      "path": "vuln_repo/app.py",
+      "lines": {
+        "begin": 8
+      }
+    }
+  },
+  {
+    "description": "Trailing whitespace",
+    "check_name": "formatting",
+    "fingerprint": "b5dc9129f2aacfc29190b635e90df8a1",
+    "severity": "info",
+    "location": {
+      "path": "vuln_repo/app.py",
+      "lines": {
+        "begin": 10
+      }
+    }
+  },
+  {
+    "description": "Trailing whitespace",
+    "check_name": "formatting",
+    "fingerprint": "38ed4e377bbfe9e26490cb5976049a0d",
+    "severity": "info",
+    "location": {
+      "path": "vuln_repo/app.py",
+      "lines": {
+        "begin": 14
+      }
+    }
+  },
+  {
+    "description": "Unused import: os",
+    "check_name": "linting",
+    "fingerprint": "c44795927b73e32eccd1805af3aba635",
+    "severity": "minor",
+    "location": {
+      "path": "vuln_repo/app.py",
+      "lines": {
+        "begin": 2
+      }
+    }
+  },
+  {
+    "description": "Missing docstring for functiondef process_data",
+    "check_name": "linting",
+    "fingerprint": "25af10bddb72bb2bb761ea57c244a9c4",
+    "severity": "minor",
+    "location": {
+      "path": "vuln_repo/app.py",
+      "lines": {
+        "begin": 5
+      }
+    }
+  },
+  {
+    "description": "Use logging instead of print",
+    "check_name": "antipattern",
+    "fingerprint": "288e0bfa44f18e3e5ed99d9d3957c4dc",
+    "severity": "major",
+    "location": {
+      "path": "vuln_repo/app.py",
+      "lines": {
+        "begin": 10
+      }
+    }
+  },
+  {
+    "description": "Standardizes output to use the system logger for better observability.",
+    "check_name": "antipattern",
+    "fingerprint": "fe7addbf5ae68cafb223e994e2187deb",
+    "severity": "major",
+    "location": {
+      "path": "vuln_repo/app.py",
+      "lines": {
+        "begin": 10
+      }
+    }
+  },
+  {
+    "description": "Prevents command injection by disabling shell execution in subprocesses.",
+    "check_name": "antipattern",
+    "fingerprint": "8c6c0fa4fb386a22a5486aa7ff90c0a5",
+    "severity": "major",
+    "location": {
+      "path": "vuln_repo/app.py",
+      "lines": {
+        "begin": 14
+      }
+    }
+  },
+  {
+    "description": "Line too long (over 79 characters)",
+    "check_name": "formatting",
+    "fingerprint": "8ef809ac11d9c6a14ced374af5c27e33",
+    "severity": "info",
+    "location": {
+      "path": "vuln_repo/ecommerce/orders.py",
+      "lines": {
+        "begin": 14
+      }
+    }
+  },
+  {
+    "description": "Missing docstring for functiondef save_user_password",
+    "check_name": "linting",
+    "fingerprint": "b73095452dc42540a329df7e77efee48",
+    "severity": "minor",
+    "location": {
+      "path": "vuln_repo/ecommerce/orders.py",
+      "lines": {
+        "begin": 7
+      }
+    }
+  },
+  {
+    "description": "Missing docstring for functiondef process_refunds",
+    "check_name": "linting",
+    "fingerprint": "e17085dc6809c6ef6faa1d8028565e03",
+    "severity": "minor",
+    "location": {
+      "path": "vuln_repo/ecommerce/orders.py",
+      "lines": {
+        "begin": 20
+      }
+    }
+  },
+  {
+    "description": "Use logging instead of print",
+    "check_name": "antipattern",
+    "fingerprint": "50518f65bd4a5e30ec47193d40fef11c",
+    "severity": "major",
+    "location": {
+      "path": "vuln_repo/ecommerce/orders.py",
+      "lines": {
+        "begin": 26
+      }
+    }
+  },
+  {
+    "description": "Standardizes output to use the system logger for better observability.",
+    "check_name": "antipattern",
+    "fingerprint": "055ffd17a71326d2b77b4524b658497a",
+    "severity": "major",
+    "location": {
+      "path": "vuln_repo/ecommerce/orders.py",
+      "lines": {
+        "begin": 26
+      }
+    }
+  }
+]
